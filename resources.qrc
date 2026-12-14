@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>shaders/globus.vert</file>
+        <file>shaders/globus.frag</file>
+        <file>shaders/line.vert</file>
+        <file>shaders/line.frag</file>
+        <file>shaders/point.vert</file>
+        <file>shaders/point.frag</file>
+        <file>textures/earth.jpg</file>
+    </qresource>
+</RCC>
